@@ -36,6 +36,7 @@ blst             = { workspace = true }
 cosmwasm-schema  = { workspace = true }
 cosmwasm-std     = { workspace = true }
 cw-storage-plus  = { workspace = true }
+cw-utils         = { workspace = true }
 hex              = { workspace = true }
 tendermint-proto = { workspace = true }
 cosmos-sdk-proto = { workspace = true }
